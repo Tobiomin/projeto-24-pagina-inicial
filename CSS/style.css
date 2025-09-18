@@ -1,0 +1,41 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+html {
+    scroll-behavior: smooth;
+}
+body{
+    height: 100vh;
+    font-family:'roboto';
+
+}
+header {
+    height: 60px;
+    padding: 10px;
+    background: #5a5a5a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    width: 100%;
+}
+li {
+    list-style: none;
+    display: inline-block;
+    padding: 10px;
+    
+
+}
+a{
+    text-decoration: none;
+    color: #fff;
+
+}
+section {
+    height: calc(100vh - 80px);
+    padding-top: 75px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
